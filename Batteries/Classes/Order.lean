@@ -5,8 +5,8 @@ Authors: Mario Carneiro
 -/
 module
 
-import Batteries.Tactic.Init
-import Batteries.Tactic.SeqFocus
+meta import Batteries.Tactic.Init
+meta import Batteries.Tactic.SeqFocus
 
 public section
 

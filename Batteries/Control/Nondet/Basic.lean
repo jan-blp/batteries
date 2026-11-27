@@ -5,7 +5,7 @@ Authors: Kim Morrison
 -/
 module
 
-import Batteries.Linter.Misc
+meta import Batteries.Linter.Misc
 public import Batteries.Data.MLList.Basic
 public import Lean.Util.MonadBacktrack
 
